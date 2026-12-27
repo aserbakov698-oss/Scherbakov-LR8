@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БагФикс.ру — Чиним то, что другие сломали</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+<body>
+    <header class="welcome_block">
+        <div class="container welcome_block_inner">
+            <div class="welcome_block_content">
+                <div class="logo">
+                    <img src="img/logo.png" alt="Логотип Apps">
+                </div>
+                <h1 class="welcome_block_title animate__animated animate__fadeInTopLeft">Мы Вам поможем,<br>даже если Вы этого не хотите!</h1>
+                <p class="welcome_block_description animate__animated animate__fadeInLeft">
+                    Наша компания сама создаст для Вас дизайн,<br>
+                    нарисует картинки и напишет код. Вам останется<br>
+                    только оплатить счета! 😀
+                </p>
+                <button type="button" class="btn big_button_yellow">Готов заказать...</button>
+            </div>
+            <div class="welcome_block_img">
+                <img src="img/header-img.png" alt="Смартфон">
+            </div>
+        </div>
+    </header>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section_title section_title_icon">
+                Что Вам необходимо?
+                <img src="img/f6.png" alt="Блокнот">
+            </h2>
+            <div class="services_list">
+                <div class="service_card">
+                    <img src="img/f3.png" alt="Карандаш" class="service_card_icon">
+                    <h3 class="service_card_title">Что-то важное!</h3>
+                    <p class="service_card_txt">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="service_card">
+                    <img src="img/f4.png" alt="Воздушный шар" class="service_card_icon">
+                    <h3 class="service_card_title">А может быть это?</h3>
+                    <p class="service_card_txt">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="service_card">
+                    <img src="img/f5.png" alt="Флаг" class="service_card_icon">
+                    <h3 class="service_card_title">Возможно, и это тоже!!!</h3>
+                    <p class="service_card_txt">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <div class="container">
+            <h2 class="section_title">Форма заказа обратного звонка</h2>
+
+             
+            <form class="order_form" action="/callback" method="post">
+                <input type="text" name="name"
+                       placeholder="Ваше имя (не 'admin123')"
+                       required minlength="2" maxlength="60">
+
+                <input type="email" name="email"
+                       placeholder="E-mail (рабочий, не info@mail.ru)"
+                       required>
+
+                <input type="tel" name="phone"
+                       placeholder="Телефон (мы не спамим, честно!)"
+                       required
+                       pattern="[\+]?[0-9\s\-\(\)]{10,18}"
+                       title="Введите номер телефона в формате +7 (XXX) XXX-XX-XX">
+
+                <textarea name="message"
+                          placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?"
+                          maxlength="500"></textarea>
+
+                <button type="submit" class="btn big_button_yellow">Спасите мой бизнес!</button>
+            </form>
+
+            
+            <h2 class="section_title" style="margin-top: 60px;">Подписка на рассылку</h2>
+            <form class="order_form" id="subscriptionForm" novalidate>
+                <div class="field">
+                    <label for="subName">Ваше имя</label>
+                    <input type="text" id="subName" name="subName"
+                           placeholder="Любое(не admin123)"
+                           aria-describedby="subNameError">
+                    <small class="error" id="subNameError"></small>
+                </div>
+
+                <div class="field">
+                    <label for="subEmail">Электронная почта</label>
+                    <input type="text" id="subEmail" name="subEmail"
+                           inputmode="email"
+                           placeholder="name@example.com"
+                           aria-describedby="subEmailError">
+                    <small class="error" id="subEmailError"></small>
+                </div>
+
+                <div class="field">
+                    <label for="subTopic">Темы рассылки</label>
+                    <select id="subTopic" name="subTopic"
+                            aria-describedby="subTopicError">
+                        <option value="">Пожалуйста, выберите тему</option>
+                        <option value="design">Дизайн</option>
+                        <option value="web">ВЭБ</option>
+                        <option value="projects">Проектирование</option>
+                        <option value="everything">Другое(Разные занимательные вещи)</option>
+                    </select>
+                    <small class="error" id="subTopicError"></small>
+                </div>
+
+                <div class="field check-field">
+                    <label>
+                        <input type="checkbox" id="subTerms" name="subTerms">
+                        Я согласен получать рассылку(c радостью)!!
+                    </label>
+                    <small class="error" id="subTermsError"></small>
+                </div>
+
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn big_button_yellow">Подписаться</button>
+            </form>
+
+             
+            <div id="subscriptionResult" class="subscription-result" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footertxt">© Все на этом сайте защищено</p>
+            <p class="footertxt">БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

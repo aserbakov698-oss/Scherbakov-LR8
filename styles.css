@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.5;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-family: inherit;
+}
+.big_button_yellow {
+    background-color: #ffd54f;
+    color: #333;
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.big_button_yellow:hover {
+    transform: scale(1.05);
+    background-color: #ffca28;
+}
+.section_title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+}
+.section_title_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.section_title_icon img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.welcome_block {
+    background: linear-gradient(135deg, #5b7ee5 0%, #6ba3e8 100%);
+    padding: 60px 0 80px;
+    min-height: 600px;
+    transition: background 0.6s ease;
+}
+.welcome_block--alternate {
+    background: linear-gradient(135deg, #52dae4db 25%, #03f781ec 75%);
+}
+.welcome_block_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.welcome_block_content {
+    flex: 1;
+    max-width: 550px;
+}
+.logo {
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+.welcome_block_title {
+    color: #fff;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.welcome_block_description {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.welcome_block_img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.welcome_block_img img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    transform: rotate(-2deg);
+    margin-bottom: -20px;
+}
+.services {
+    padding: 80px 0;
+    background-color: #fff;
+}
+.services_list {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.service_card {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+.service_card--faded {
+    opacity: 0;
+}
+
+.service_card_icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+.service_card_title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.service_card_txt {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.order {
+    padding: 80px 0;
+    background-color: #e8ecf1;
+}
+
+.order_form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order_form input,
+.order_form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-family: inherit;
+    border: 1px solid #d0d5dd;
+    border-radius: 4px;
+    background-color: #fff;
+    outline: none;
+}
+
+.order_form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+ 
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field label {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.field select {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-family: inherit;
+    border: 1px solid #d0d5dd;
+    border-radius: 4px;
+    background-color: #fff;
+    outline: none;
+}
+
+.check-field label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.check-field input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.error {
+    min-height: 18px;
+    color: #c62828;
+    font-size: 13px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
+    border-color: #c62828;
+    background-color: #fffafa;
+}
+
+.form-message {
+    min-height: 20px;
+    color: #28744b;
+    font-weight: 600;
+    text-align: center;
+}
+
+.subscription-result {
+    max-width: 500px;
+    margin: 25px auto 0;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+    display: none;
+}
+
+.subscription-result--visible {
+    display: block;
+}
+
+.subscription-result strong {
+    color: #2563eb;
+}
+
+.footer {
+    background: linear-gradient(135deg, #5b7ee5 0%, #6ba3e8 100%);
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footertxt {
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-15px) rotate(-2deg); }
+}
+
+.welcome_block_img img {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+}
+
+.btn--pulse {
+    animation: pulse 2s ease-in-out infinite;
+}
+/* Для небольших планшетов*/
+@media (max-width: 1199px) {
+     
+    .services,
+    .order {
+        padding: 60px 0;
+    }
+
+     
+    .welcome_block_title {
+        font-size: 32px;
+    }
+
+     
+    .welcome_block_img img {
+        max-width: 380px;
+    }
+
+     
+    .services_list {
+        gap: 20px;
+    }
+
+     
+    .service_card_icon {
+        width: 60px;
+        height: 60px;
+    }
+
+     
+    .section_title {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+     
+    .section_title_icon img {
+        width: 50px;
+        height: 50px;
+    }
+}
+/* Для мобилочек*/
+@media (max-width: 991px) {
+     
+    body {
+        font-size: 17px;
+    }
+
+     
+    .welcome_block {
+        padding: 40px 0 60px;
+        min-height: auto;
+    }
+
+    .welcome_block_inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .welcome_block_content {
+        max-width: 100%;
+        order: 1;  
+    }
+
+    .welcome_block_img {
+        order: 2;  
+        justify-content: center;
+    }
+
+    .welcome_block_img img {
+        max-width: 320px;
+        margin-bottom: 0;
+    }
+
+    .welcome_block_title {
+        font-size: 28px;
+    }
+
+    .welcome_block_description {
+        font-size: 17px;
+    }
+
+    .logo {
+        margin: 0 auto 25px;
+    }
+
+     
+    .services {
+        padding: 50px 0;
+    }
+
+    .services_list {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .service_card {
+        padding: 25px 20px;
+    }
+
+    .service_card_icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    .service_card_title {
+        font-size: 22px;
+    }
+
+    .service_card_txt {
+        font-size: 16px;
+    }
+
+    .section_title {
+        font-size: 24px;
+        margin-bottom: 35px;
+    }
+
+    .section_title_icon {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section_title_icon img {
+        width: 50px;
+        height: 50px;
+    }
+
+    
+    .order {
+        padding: 50px 0;
+    }
+
+    .order_form {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    
+    .order_form input,
+    .order_form textarea {
+        padding: 16px;
+        font-size: 17px;
+        min-height: 48px;  
+    }
+
+    .order_form textarea {
+        min-height: 120px;
+    }
+
+     
+    .btn {
+        padding: 16px 32px;
+        font-size: 17px;
+        min-height: 48px;
+    }
+
+    .big_button_yellow {
+        padding: 18px;
+        font-size: 18px;
+    }
+
+     
+    .footer {
+        padding: 25px 0;
+    }
+
+    .footertxt {
+        font-size: 15px;
+    }
+}
